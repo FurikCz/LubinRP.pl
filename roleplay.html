@@ -1,0 +1,703 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Lubin RP | RolePlay</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* =====================================
+           ROLEPLAY STRONA
+        ====================================== */
+
+        .rp-page {
+
+            min-height: 100vh;
+
+            padding: 150px 20px 100px;
+
+            text-align: center;
+
+            background:
+                radial-gradient(
+                    circle at 20% 25%,
+                    rgba(145, 70, 255, 0.12),
+                    transparent 35%
+                ),
+                radial-gradient(
+                    circle at 80% 70%,
+                    rgba(255, 255, 255, 0.07),
+                    transparent 35%
+                ),
+                #050910;
+        }
+
+
+        .rp-content {
+
+            max-width: 1100px;
+
+            margin: auto;
+        }
+
+
+        /* =====================================
+           TYTUŁ
+        ====================================== */
+
+        .rp-title {
+
+            font-size: clamp(50px, 8vw, 90px);
+
+            margin-bottom: 20px;
+        }
+
+
+        .rp-title span {
+
+            color: #9b5cff;
+        }
+
+
+        .rp-title b {
+
+            color: white;
+        }
+
+
+        /* =====================================
+           OPIS
+        ====================================== */
+
+        .rp-description {
+
+            max-width: 750px;
+
+            margin: 0 auto 50px;
+
+            color: #aeb9c5;
+
+            font-size: 18px;
+        }
+
+
+        /* =====================================
+           BOXES
+        ====================================== */
+
+        .rp-boxes {
+
+            display: grid;
+
+            grid-template-columns: repeat(2, 1fr);
+
+            gap: 25px;
+
+            max-width: 950px;
+
+            margin: 50px auto;
+        }
+
+
+        .rp-box {
+
+            padding: 35px;
+
+            background: rgba(10, 18, 27, 0.88);
+
+            border: 1px solid rgba(255,255,255,0.08);
+
+            border-radius: 15px;
+
+            text-align: left;
+
+            transition: 0.3s;
+        }
+
+
+        .rp-box:hover {
+
+            transform: translateY(-5px);
+
+            border-color: rgba(155, 92, 255, 0.5);
+        }
+
+
+        .rp-box h2 {
+
+            margin-bottom: 15px;
+
+            color: #9b5cff;
+        }
+
+
+        .rp-box p {
+
+            color: #9da9b5;
+        }
+
+
+        /* =====================================
+           KOD SERWERA
+        ====================================== */
+
+        .server-code {
+
+            margin-top: 20px;
+
+            padding: 18px;
+
+            background: #070b12;
+
+            border: 1px solid rgba(155, 92, 255, 0.3);
+
+            border-radius: 10px;
+
+            font-size: 22px;
+
+            font-weight: bold;
+
+            color: #b47cff;
+
+            text-align: center;
+
+            letter-spacing: 2px;
+        }
+
+
+        /* =====================================
+           PRZYCISK
+        ====================================== */
+
+        .server-link {
+
+            display: inline-block;
+
+            margin-top: 20px;
+
+            padding: 13px 24px;
+
+            background: #8b4de8;
+
+            color: white;
+
+            text-decoration: none;
+
+            border-radius: 8px;
+
+            font-weight: bold;
+
+            transition: 0.3s;
+        }
+
+
+        .server-link:hover {
+
+            background: #7338c9;
+
+            transform: translateY(-3px);
+        }
+
+
+        /* =====================================
+           POWRÓT
+        ====================================== */
+
+        .rp-back {
+
+            display: inline-block;
+
+            margin-top: 30px;
+
+            color: #aaa;
+
+            text-decoration: none;
+
+            transition: 0.3s;
+        }
+
+
+        .rp-back:hover {
+
+            color: #9b5cff;
+        }
+
+
+        /* =====================================
+           MENU O NAS
+        ====================================== */
+
+        .dropdown {
+
+            position: relative;
+        }
+
+
+        .dropbtn {
+
+            color: #ddd;
+
+            text-decoration: none;
+
+            font-size: 15px;
+
+            transition: 0.3s;
+        }
+
+
+        .dropbtn:hover {
+
+            color: #9b5cff;
+        }
+
+
+        .dropdown-content {
+
+            position: absolute;
+
+            top: 100%;
+
+            left: 50%;
+
+            transform:
+                translateX(-50%)
+                translateY(10px);
+
+            min-width: 180px;
+
+            padding: 8px;
+
+            background: rgba(11, 8, 18, 0.97);
+
+            border: 1px solid rgba(255,255,255,0.08);
+
+            border-radius: 10px;
+
+            box-shadow:
+                0 10px 30px
+                rgba(0,0,0,0.4);
+
+            opacity: 0;
+
+            visibility: hidden;
+
+            transition: 0.25s;
+
+            z-index: 2000;
+        }
+
+
+        .dropdown:hover .dropdown-content {
+
+            opacity: 1;
+
+            visibility: visible;
+
+            transform:
+                translateX(-50%)
+                translateY(0);
+        }
+
+
+        .dropdown-content a {
+
+            display: block;
+
+            padding: 12px 15px;
+
+            color: #ddd;
+
+            text-decoration: none;
+
+            border-radius: 7px;
+
+            transition: 0.2s;
+
+            white-space: nowrap;
+        }
+
+
+        .dropdown-content a:hover {
+
+            background:
+                rgba(155,92,255,0.10);
+
+            color: #9b5cff;
+        }
+
+
+        /* =====================================
+           MOBILE
+        ====================================== */
+
+        @media (max-width: 700px) {
+
+            .rp-boxes {
+
+                grid-template-columns: 1fr;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================
+         HEADER
+    ====================================== -->
+
+    <header>
+
+        <a
+            href="index.html#start"
+            class="logo"
+        >
+
+            <span>LUBIN</span> <b>RP</b>
+
+        </a>
+
+
+        <nav>
+
+            <a href="index.html#start">
+                Dom
+            </a>
+
+
+            <!-- O NAS -->
+
+            <div class="dropdown">
+
+                <a
+                    href="index.html#o-nas"
+                    class="dropbtn"
+                >
+                    O nas ▾
+                </a>
+
+
+                <div class="dropdown-content">
+
+                    <a href="roleplay.html">
+                        🎮 RolePlay
+                    </a>
+
+                    <a href="staff.html">
+                        🛡️ Staff
+                    </a>
+
+                    <a href="spolecznosc.html">
+                        👥 Społeczność
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <a href="index.html#aktualnosci">
+                Aktualności
+            </a>
+
+
+            <a href="index.html#galeria">
+                Galeria
+            </a>
+
+
+            <a href="index.html#regulaminy">
+                Regulamin
+            </a>
+
+
+            <a href="index.html#discord">
+                Discord
+            </a>
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- =====================================
+         ROLEPLAY
+    ====================================== -->
+
+    <main class="rp-page">
+
+        <div class="rp-content">
+
+
+            <p class="section-small">
+                LUBIN RP
+            </p>
+
+
+            <h1 class="rp-title">
+
+                <span>ROLE</span> <b>PLAY</b>
+
+            </h1>
+
+
+            <p class="rp-description">
+
+                Lubin RP to jeden z rozwijających się serwerów
+                skupionych na rozgrywce RolePlay w Emergency Hamburg.
+                Stawiamy na coraz lepszą jakość rozgrywki,
+                aktywną społeczność oraz dobrą atmosferę.
+
+            </p>
+
+
+
+            <!-- =====================================
+                 INFORMACJE
+            ====================================== -->
+
+            <div class="rp-boxes">
+
+
+                <!-- EMERGENCY HAMBURG -->
+
+                <div class="rp-box">
+
+                    <h2>
+                        🚓 Emergency Hamburg
+                    </h2>
+
+                    <p>
+
+                        Dołącz do naszej rozgrywki w Emergency Hamburg
+                        i rozpocznij swoją przygodę z Lubin RP.
+
+                        Wspólnie tworzymy ciekawe sytuacje,
+                        rozwijamy RolePlay i staramy się,
+                        aby każda rozgrywka była coraz lepsza.
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- CORAZ LEPSZE RP -->
+
+                <div class="rp-box">
+
+                    <h2>
+                        📈 Coraz lepsze RP
+                    </h2>
+
+                    <p>
+
+                        Cały czas rozwijamy nasz serwer.
+                        Wprowadzamy nowe pomysły, ulepszamy
+                        organizację oraz dbamy o jakość RolePlay.
+
+                        Naszym celem jest stworzenie
+                        jednej z większych społeczności RP
+                        w Emergency Hamburg.
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- KOD -->
+
+                <div class="rp-box">
+
+                    <h2>
+                        🔑 Kod serwera
+                    </h2>
+
+                    <p>
+
+                        Tutaj znajdziesz kod potrzebny
+                        do dołączenia do naszego serwera
+                        w Emergency Hamburg.
+
+                    </p>
+
+
+                    <div class="server-code">
+
+                        4197ew1n
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- LINK -->
+
+                <div class="rp-box">
+
+                    <h2>
+                        🔗 Dołącz do serwera
+                    </h2>
+
+                    <p>
+
+                        Kliknij przycisk poniżej,
+                        aby przejść bezpośrednio
+                        do naszego serwera.
+
+                    </p>
+
+
+                    <a
+                        class="server-link"
+                        href="https://www.roblox.com/share?v=v2&code=5ihdm3h6hxij7k"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+
+                        🚓 DOŁĄCZ DO SERWERA
+
+                    </a>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- =====================================
+                 DISCORD
+            ====================================== -->
+
+<div class="rp-social-boxes">
+
+    <!-- DISCORD -->
+
+    <div class="rp-box">
+
+        <h2>
+            💬 Nasz Discord
+        </h2>
+
+        <p>
+
+            Chcesz być na bieżąco z wydarzeniami,
+            poznać innych graczy oraz dowiedzieć się
+            o nowych wydarzeniach?
+
+            Dołącz do naszego Discorda!
+
+        </p>
+
+        <a
+            class="server-link"
+            href="https://discord.gg/lubinrp"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+
+            💬 DOŁĄCZ NA DISCORD
+
+        </a>
+
+    </div>
+
+
+    <!-- TIKTOK -->
+
+    <div class="rp-box">
+
+        <h2>
+            🎵 Nasz TikTok
+        </h2>
+
+        <p>
+
+            Obserwuj nasz TikTok i zobacz
+            najnowsze materiały, akcje RP
+            oraz najlepsze momenty Lubin RP!
+
+        </p>
+
+        <a
+            class="server-link"
+            href="https://www.tiktok.com/@lubin_rp_eh?_r=1&_t=ZN-98w4vhqDITG"
+            target="_blank"
+            rel="noopener noreferrer"
+        >
+
+            🎵 DOŁĄCZ NA TIKTOK
+
+        </a>
+
+    </div>
+
+</div>
+
+
+
+            <!-- =====================================
+                 POWRÓT
+            ====================================== -->
+
+            <a
+                href="index.html#start"
+                class="rp-back"
+            >
+
+                ← Wróć na stronę główną
+
+            </a>
+
+
+        </div>
+
+    </main>
+
+
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer>
+
+        <div class="logo">
+
+            <span>LUBIN</span> <b>RP</b>
+
+        </div>
+
+
+        <p>
+
+            © 2026 Lubin RP. Wszelkie prawa zastrzeżone.
+
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>

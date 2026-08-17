@@ -1,0 +1,956 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Lubin RP | Oficjalna strona</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     HEADER
+===================================================== -->
+
+<header>
+
+    <a href="index.html#start" class="logo">
+        <span>LUBIN</span> <b>RP</b>
+    </a>
+
+
+    <nav>
+
+        <a href="#start">
+            Dom
+        </a>
+
+
+        <div class="dropdown">
+
+            <a href="#o-nas" class="dropbtn">
+                O nas ▾
+            </a>
+
+            <div class="dropdown-content">
+
+                <a href="roleplay.html">
+                    🎮 RolePlay
+                </a>
+
+                <a href="staff.html">
+                    🛡️ Staff
+                </a>
+
+                <a href="spolecznosc.html">
+                    👥 Społeczność
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <a href="#aktualnosci">
+            Aktualności
+        </a>
+
+        <a href="#galeria">
+            Galeria
+        </a>
+
+        <a href="#regulaminy">
+            Regulamin
+        </a>
+
+        <a href="#discord">
+            Discord
+        </a>
+
+    </nav>
+
+</header>
+
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="hero" id="start">
+
+    <div class="hero-content">
+
+
+        <!-- RÁMEČEK -->
+
+        <div class="hero-tag">
+            🔥 PL Emergency Hamburg • Roblox
+        </div>
+
+
+        <!-- HLAVNÍ NADPIS -->
+
+        <h1 class="hero-title">
+
+            <span class="welcome-text">
+                Witaj na
+            </span>
+
+            <span class="lubin-title">
+                Lubin RP
+            </span>
+
+        </h1>
+
+
+        <!-- POPIS -->
+
+        <p class="hero-description">
+
+            Witaj na oficjalnej stronie Lubin RP.
+            Dołącz do naszej społeczności, poznaj innych graczy
+            i rozpocznij swoją przygodę w świecie RolePlay.
+
+        </p>
+
+        <!-- =================================================
+             KOD SERWERA
+        ================================================== -->
+
+        <div class="server-code-box">
+
+            <div class="server-code">
+
+                <span class="code-label">
+                    KOD SERWERA
+                </span>
+
+                <span id="serverCode">
+                    4197ew1n
+                </span>
+
+            </div>
+
+
+            <button
+                class="copy-code"
+                onclick="copyServerCode()"
+            >
+
+                📋 Kopiuj kod
+
+            </button>
+
+        </div>
+
+
+        <!-- =================================================
+             STATYSTIKY
+        ================================================== -->
+
+        <div class="hero-stats">
+
+
+            <div class="hero-stat">
+
+                <div class="stat-icon">
+                    🕐
+                </div>
+
+                <div class="stat-number">
+                    24/7
+                </div>
+
+                <div class="stat-text">
+                    Aktywni cały czas
+                </div>
+
+            </div>
+
+
+
+            <div class="hero-stat">
+
+                <div class="stat-icon">
+                    👥
+                </div>
+
+                <div class="stat-number">
+                    1000+
+                </div>
+
+                <div class="stat-text">
+                    Obywateli Lubin RP
+                </div>
+
+            </div>
+
+
+
+            <div class="hero-stat">
+
+                <div class="stat-icon">
+                    🚓
+                </div>
+
+                <div class="stat-number">
+                    RP
+                </div>
+
+                <div class="stat-text">
+                    Rozgrywka RolePlay
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <!-- =================================================
+             TLAČÍTKA
+        ================================================== -->
+
+        <div class="buttons">
+
+            <a
+                class="button primary"
+                href="https://discord.gg/lubinrp"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                💬 Dołącz na Discord
+            </a>
+
+
+<a
+    class="button secondary"
+    href="https://www.tiktok.com/@lubin_rp_eh?_r=1&_t=ZN-98w4vhqDITG"
+    target="_blank"
+    rel="noopener noreferrer"
+>
+    🎵 Dołącz na TikTok
+</a>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     O NAS
+===================================================== -->
+
+<section id="o-nas" class="section">
+
+
+    <p class="section-small">
+        POZNAJ NAS
+    </p>
+
+
+    <h2>
+        O <span>Lubin RP</span>
+    </h2>
+
+
+    <p class="description">
+
+        Lubin RP to społeczność skupiona wokół
+        rozgrywki RolePlay w Emergency Hamburg.
+
+        Naszym celem jest stworzenie aktywnego,
+        przyjaznego i profesjonalnego środowiska
+        dla każdego gracza.
+
+    </p>
+
+
+    <div class="cards">
+
+
+        <a
+            href="roleplay.html"
+            class="card"
+        >
+
+            <div class="icon">
+                🎮
+            </div>
+
+            <h3>
+                RolePlay
+            </h3>
+
+            <p>
+                Twórz własne historie, rozwijaj swoją postać
+                i baw się razem z innymi graczami.
+            </p>
+
+        </a>
+
+
+
+        <a
+            href="staff.html"
+            class="card"
+        >
+
+            <div class="icon">
+                🛡️
+            </div>
+
+            <h3>
+                Staff
+            </h3>
+
+            <p>
+                Poznaj nasz zespół Staff oraz osoby
+                odpowiedzialne za rozwój Lubin RP.
+            </p>
+
+        </a>
+
+
+
+        <a
+            href="spolecznosc.html"
+            class="card"
+        >
+
+            <div class="icon">
+                👥
+            </div>
+
+            <h3>
+                Społeczność
+            </h3>
+
+            <p>
+                Poznaj naszych graczy, wydarzenia
+                oraz osoby tworzące Lubin RP.
+            </p>
+
+        </a>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     AKTUALNOŚCI
+===================================================== -->
+
+<section
+    id="aktualnosci"
+    class="section"
+>
+
+
+    <p class="section-small">
+        CO NOWEGO?
+    </p>
+
+
+    <h2>
+        Aktualności
+    </h2>
+
+
+    <p class="description">
+
+        Najważniejsze informacje, wydarzenia
+        oraz nowości dotyczące Lubin RP.
+
+    </p>
+
+
+    <div class="news">
+
+
+        <article>
+
+            <span>
+                NOWOŚĆ
+            </span>
+
+            <h3>
+                Witamy na stronie Lubin RP!
+            </h3>
+
+            <p>
+                Oficjalna strona Lubin RP jest już dostępna.
+                Znajdziesz tutaj informacje o serwerze,
+                Staffie, RolePlay oraz naszej społeczności.
+            </p>
+
+        </article>
+
+
+
+        <article>
+
+            <span>
+                DISCORD
+            </span>
+
+            <h3>
+                Dołącz do naszej społeczności
+            </h3>
+
+            <p>
+                Nie jesteś jeszcze na naszym Discordzie?
+                Dołącz już teraz i bądź na bieżąco
+                z najnowszymi informacjami Lubin RP.
+            </p>
+
+        </article>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     GALERIA
+===================================================== -->
+
+<section
+    id="galeria"
+    class="section gallery-section"
+>
+
+
+    <p class="section-small">
+        LUBIN RP
+    </p>
+
+
+    <h2>
+        Nasza <span>Galeria</span>
+    </h2>
+
+
+    <p class="description">
+
+        Zobacz najciekawsze momenty z naszej społeczności
+        oraz rozgrywek Lubin RP.
+
+    </p>
+
+
+<div class="gallery-wrapper">
+
+    <!-- ŠIPKA DOLEVA -->
+    <button
+        class="gallery-arrow left"
+        id="galleryPrev"
+        aria-label="Poprzednie zdjęcie"
+    >
+        ‹
+    </button>
+
+
+    <!-- GALERIA -->
+
+    <div class="gallery" id="gallery">
+
+
+        <!-- ZDJĘCIE 1 -->
+
+        <div class="gallery-item">
+
+            <img
+                src="https://media.discordapp.net/attachments/1521070461109276732/1538612854700122122/image.png?ex=6a83f922&is=6a82a7a2&hm=f778cd4abb95610992ed19d99acf874b24ad0f37a2ea3af4f19303cbbb9b31ec&=&format=webp&quality=lossless&width=724&height=933"
+                alt="Lubin RP"
+            >
+
+            <div class="gallery-overlay">
+
+                <span>🚓</span>
+
+                <h3>
+                    Lubin RP
+                </h3>
+
+                <p>
+                    Rozgrywka RolePlay
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- ZDJĘCIE 2 -->
+
+        <div class="gallery-item">
+
+            <img
+                src="https://media.discordapp.net/attachments/1521070461109276732/1536349351608193105/image.png?ex=6a83a615&is=6a825495&hm=2f2d93c5f5513f5c2e606a776b746e9858a322eac25ad226bb7503458b8ef7e9&=&format=webp&quality=lossless&width=1870&height=606"
+                alt="Emergency Hamburg"
+            >
+
+            <div class="gallery-overlay">
+
+                <span>🌆</span>
+
+                <h3>
+                    Emergency Hamburg
+                </h3>
+
+                <p>
+                    Wspólna rozgrywka
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- ZDJĘCIE 3 -->
+
+        <div class="gallery-item">
+
+            <img
+                src="https://media.discordapp.net/attachments/1521070461109276732/1529552802781724833/Zrzut_ekranu_2026-07-22_201531.png?ex=6a83f8cd&is=6a82a74d&hm=40543723831e1e9adf0b8e8cd7d9e3618c2d942c96eb407df48ac39d199a82f8&=&format=webp&quality=lossless&width=1285&height=803"
+                alt="Akcje RP"
+            >
+
+            <div class="gallery-overlay">
+
+                <span>🚔</span>
+
+                <h3>
+                    Akcje RP
+                </h3>
+
+                <p>
+                    Najlepsze momenty
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- ZDJĘCIE 4 -->
+
+        <div class="gallery-item">
+
+            <img
+                src="https://media.discordapp.net/attachments/1521070461109276732/1529216749122224128/Zrzut_ekranu_2026-07-21_214500.png?ex=6a841154&is=6a82bfd4&hm=0910eb0c773ab0da28e7a746e104e102587f4fd912d82ef424384ba3589a98ca&=&format=webp&quality=lossless&width=1484&height=803"
+                alt="Społeczność Lubin RP"
+            >
+
+            <div class="gallery-overlay">
+
+                <span>💜</span>
+
+                <h3>
+                    Społeczność
+                </h3>
+
+                <p>
+                    Razem tworzymy Lubin RP
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- ZDJĘCIE 5 -->
+
+        <div class="gallery-item">
+
+            <img
+                src="images/gallery5.jpg"
+                alt="Lubin RP"
+            >
+
+            <div class="gallery-overlay">
+
+                <span>🚑</span>
+
+                <h3>
+                    Służby
+                </h3>
+
+                <p>
+                    Wspólne akcje RP
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- ZDJĘCIE 6 -->
+
+        <div class="gallery-item">
+
+            <img
+                src="images/gallery6.jpg"
+                alt="Lubin RP"
+            >
+
+            <div class="gallery-overlay">
+
+                <span>🚒</span>
+
+                <h3>
+                    Akcje specjalne
+                </h3>
+
+                <p>
+                    Najciekawsze wydarzenia
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- ZDJĘCIE 7 -->
+
+        <div class="gallery-item">
+
+            <img
+                src="images/gallery7.jpg"
+                alt="Lubin RP"
+            >
+
+            <div class="gallery-overlay">
+
+                <span>👮</span>
+
+                <h3>
+                    Policja
+                </h3>
+
+                <p>
+                    Codzienna służba
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- ZDJĘCIE 8 -->
+
+        <div class="gallery-item">
+
+            <img
+                src="images/gallery8.jpg"
+                alt="Lubin RP"
+            >
+
+            <div class="gallery-overlay">
+
+                <span>🏙️</span>
+
+                <h3>
+                    Miasto
+                </h3>
+
+                <p>
+                    Życie mieszkańców Lubin RP
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- ŠIPKA DOPRAVA -->
+
+    <button
+        class="gallery-arrow right"
+        id="galleryNext"
+        aria-label="Następne zdjęcie"
+    >
+        ›
+    </button>
+
+</div>
+
+
+<!-- TEČKY -->
+
+<div
+    class="gallery-dots"
+    id="galleryDots"
+>
+</div>
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     REGULAMINY
+===================================================== -->
+
+<section
+    id="regulaminy"
+    class="section dark"
+>
+
+
+    <p class="section-small">
+        ZASADY LUBIN RP
+    </p>
+
+
+    <h2>
+        Regulaminy <span>Lubin RP</span>
+    </h2>
+
+
+    <p class="description">
+
+        Zapoznaj się z zasadami obowiązującymi
+        na naszym Discordzie oraz podczas
+        rozgrywki RolePlay.
+
+    </p>
+
+
+    <div class="rules-container">
+
+
+        <div class="rule-card">
+
+            <div class="rule-icon">
+                📜
+            </div>
+
+            <h3>
+                Regulamin Ogólny
+            </h3>
+
+            <p>
+                Zasady obowiązujące wszystkich
+                członków społeczności Lubin RP.
+            </p>
+
+
+            <div class="rule-list">
+
+                <p>
+                    01. Szanuj innych członków społeczności.
+                </p>
+
+                <p>
+                    02. Zakaz obrażania i prowokowania innych.
+                </p>
+
+                <p>
+                    03. Zakaz spamu oraz reklamowania innych serwerów.
+                </p>
+
+                <p>
+                    04. Stosuj się do poleceń administracji.
+                </p>
+
+                <p>
+                    05. Dbaj o dobrą atmosferę na serwerze.
+                </p>
+
+                <p>
+                    06. Zakazane jest wykorzystywanie błędów.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="rule-card">
+
+            <div class="rule-icon">
+                🎮
+            </div>
+
+            <h3>
+                Regulamin RolePlay
+            </h3>
+
+            <p>
+                Zasady dotyczące rozgrywki
+                RolePlay w Emergency Hamburg.
+            </p>
+
+
+            <div class="rule-list">
+
+                <p>
+                    01. Zakaz używania skinów nie RolePlay typu Kura, Pingwin itp.
+                </p>
+
+                <p>
+                    02. Zakaz puszczania jakichkolwiek piosenek na voice chat na Robloxie.
+                </p>
+
+                <p>
+                    03. Zakaz obrażania się nawzajem. Jeśli macie problem, zgłoście go administracji.
+                </p>
+
+                <p>
+                    04. Zakaz trollowania innych graczy.
+                </p>
+
+                <p>
+                    05. Zakaz podważania regulaminu.
+                </p>
+
+                <p>
+                    06. Szanuj innych graczy podczas rozgrywki.
+                </p>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     DISCORD
+===================================================== -->
+
+<section
+    id="discord"
+    class="discord"
+>
+
+
+    <h2>
+        Dołącz do <span>Lubin RP</span>
+    </h2>
+
+
+    <p>
+
+        Chcesz być częścią naszej społeczności?
+
+        Dołącz do naszego Discorda
+        i poznaj innych obywateli Lubin RP!
+
+    </p>
+
+
+    <a
+        class="button primary"
+        href="https://discord.gg/lubinrp"
+        target="_blank"
+        rel="noopener noreferrer"
+    >
+
+        💬 DOŁĄCZ NA DISCORD
+
+    </a>
+
+
+</section>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer>
+
+    <a
+        href="index.html#start"
+        class="logo"
+    >
+
+        <span>LUBIN</span> <b>RP</b>
+
+    </a>
+
+
+    <p>
+        © 2026 Lubin RP. Wszelkie prawa zastrzeżone.
+    </p>
+
+</footer>
+
+
+
+<script src="script.js"></script>
+
+
+<script>
+
+/* =========================================
+   KOPIOWANIE KODU SERWERA
+========================================= */
+
+function copyServerCode() {
+
+    const code =
+        document.getElementById("serverCode").innerText;
+
+    navigator.clipboard.writeText(code);
+
+    const button =
+        document.querySelector(".copy-code");
+
+    const originalText =
+        button.innerHTML;
+
+    button.innerHTML =
+        "✅ Skopiowano!";
+
+    setTimeout(() => {
+
+        button.innerHTML =
+            originalText;
+
+    }, 2000);
+
+}
+
+</script>
+
+
+</body>
+
+</html>

@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Lubin RP | Społeczność</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+
+        /* =====================================
+           COMMUNITY PAGE
+        ===================================== */
+
+        .community-page {
+
+            min-height: 100vh;
+
+            padding: 150px 20px 100px;
+
+            text-align: center;
+
+            background:
+                radial-gradient(
+                    circle at 20% 25%,
+                    rgba(138, 43, 226, 0.12),
+                    transparent 35%
+                ),
+                radial-gradient(
+                    circle at 80% 70%,
+                    rgba(255, 255, 255, 0.06),
+                    transparent 35%
+                ),
+                #050910;
+        }
+
+
+        .community-content {
+
+            max-width: 1100px;
+
+            margin: auto;
+        }
+
+
+        /* =====================================
+           TITLE
+        ===================================== */
+
+        .community-title {
+
+            font-size: clamp(50px, 8vw, 90px);
+
+            line-height: 1;
+
+            margin-bottom: 25px;
+
+            color: white;
+        }
+
+
+        .community-title span {
+
+            color: #8a2be2;
+
+        }
+
+
+        .community-description {
+
+            max-width: 750px;
+
+            margin: 0 auto 60px;
+
+            color: #b7bec8;
+
+            font-size: 18px;
+
+            line-height: 1.8;
+        }
+
+
+        /* =====================================
+           COMMUNITY CARDS
+        ===================================== */
+
+        .community-info {
+
+            display: grid;
+
+            grid-template-columns: repeat(3, 1fr);
+
+            gap: 22px;
+
+            max-width: 1100px;
+
+            margin: 40px auto 0;
+        }
+
+
+        .community-card {
+
+            padding: 35px 25px;
+
+            min-height: 250px;
+
+            display: flex;
+
+            flex-direction: column;
+
+            justify-content: center;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(15, 18, 27, 0.96),
+                    rgba(9, 11, 17, 0.96)
+                );
+
+            border: 1px solid rgba(255,255,255,0.07);
+
+            border-radius: 17px;
+
+            transition:
+                transform 0.3s,
+                border-color 0.3s,
+                box-shadow 0.3s;
+        }
+
+
+        .community-card:hover {
+
+            transform: translateY(-7px);
+
+            border-color: rgba(138,43,226,0.45);
+
+            box-shadow:
+                0 12px 35px rgba(0,0,0,0.3),
+                0 0 25px rgba(138,43,226,0.06);
+        }
+
+
+        /* =====================================
+           ICON
+        ===================================== */
+
+        .community-icon {
+
+            width: 70px;
+
+            height: 70px;
+
+            display: flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            margin: 0 auto 20px;
+
+            font-size: 36px;
+
+            background:
+                rgba(138,43,226,0.08);
+
+            border:
+                1px solid rgba(138,43,226,0.18);
+
+            border-radius: 15px;
+        }
+
+
+        /* =====================================
+           CARD TEXT
+        ===================================== */
+
+        .community-card h2 {
+
+            margin-bottom: 12px;
+
+            color: white;
+
+            font-size: 22px;
+        }
+
+
+        .community-card p {
+
+            color: #858f9b;
+
+            line-height: 1.7;
+
+            font-size: 14px;
+        }
+
+
+        /* =====================================
+           DISCORD BOX
+        ===================================== */
+
+        .community-discord {
+
+            max-width: 850px;
+
+            margin: 65px auto 0;
+
+            padding: 50px 30px;
+
+            background:
+                linear-gradient(
+                    145deg,
+                    rgba(17,12,28,0.96),
+                    rgba(9,12,18,0.96)
+                );
+
+            border:
+                1px solid rgba(138,43,226,0.22);
+
+            border-radius: 20px;
+
+            box-shadow:
+                0 15px 45px rgba(0,0,0,0.25);
+
+            transition: 0.3s;
+        }
+
+
+        .community-discord:hover {
+
+            border-color:
+                rgba(138,43,226,0.45);
+
+            transform: translateY(-3px);
+        }
+
+
+        .community-discord h2 {
+
+            margin-bottom: 15px;
+
+            color: white;
+
+            font-size: 28px;
+        }
+
+
+        .community-discord p {
+
+            color: #a5aeb9;
+
+            margin-bottom: 30px;
+
+            line-height: 1.7;
+        }
+
+
+        /* =====================================
+           DISCORD BUTTON
+        ===================================== */
+
+        .community-button {
+
+            display: inline-flex;
+
+            align-items: center;
+
+            justify-content: center;
+
+            padding: 14px 28px;
+
+            background: #8a2be2;
+
+            color: white;
+
+            text-decoration: none;
+
+            border-radius: 9px;
+
+            font-weight: bold;
+
+            border: 1px solid
+                rgba(255,255,255,0.08);
+
+            box-shadow:
+                0 8px 25px rgba(138,43,226,0.18);
+
+            transition: 0.3s;
+        }
+
+
+        .community-button:hover {
+
+            background: #7624c4;
+
+            transform: translateY(-3px);
+
+            box-shadow:
+                0 12px 30px rgba(138,43,226,0.28);
+        }
+
+
+        /* =====================================
+           BACK BUTTON
+        ===================================== */
+
+        .community-back {
+
+            display: inline-flex;
+
+            align-items: center;
+
+            gap: 8px;
+
+            margin-top: 45px;
+
+            padding: 12px 20px;
+
+            color: #9da5af;
+
+            text-decoration: none;
+
+            background:
+                rgba(255,255,255,0.025);
+
+            border:
+                1px solid rgba(255,255,255,0.08);
+
+            border-radius: 9px;
+
+            transition: 0.3s;
+        }
+
+
+        .community-back:hover {
+
+            color: white;
+
+            border-color:
+                rgba(138,43,226,0.4);
+
+            background:
+                rgba(138,43,226,0.08);
+
+            transform: translateY(-2px);
+        }
+
+
+        /* =====================================
+           MOBILE
+        ===================================== */
+
+        @media (max-width: 900px) {
+
+            .community-info {
+
+                grid-template-columns:
+                    repeat(2, 1fr);
+
+            }
+
+        }
+
+
+        @media (max-width: 600px) {
+
+            .community-page {
+
+                padding:
+                    120px 15px 80px;
+
+            }
+
+
+            .community-title {
+
+                font-size: 52px;
+
+            }
+
+
+            .community-description {
+
+                font-size: 16px;
+
+            }
+
+
+            .community-info {
+
+                grid-template-columns: 1fr;
+
+            }
+
+
+            .community-card {
+
+                min-height: auto;
+
+                padding: 30px 22px;
+
+            }
+
+
+            .community-discord {
+
+                padding: 35px 20px;
+
+            }
+
+
+            .community-discord h2 {
+
+                font-size: 24px;
+
+            }
+
+
+            .community-button {
+
+                width: 100%;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================
+         HEADER
+    ====================================== -->
+
+    <header>
+
+        <a
+            href="index.html#start"
+            class="logo"
+        >
+
+            <span>LUBIN</span> <b>RP</b>
+
+        </a>
+
+
+        <nav>
+
+
+            <!-- DOM -->
+
+            <a href="index.html#start">
+                Dom
+            </a>
+
+
+
+            <!-- O NAS -->
+
+            <div class="dropdown">
+
+                <a
+                    href="#o-nas"
+                    class="dropbtn"
+                >
+
+                    O nas ▾
+
+                </a>
+
+
+                <div class="dropdown-content">
+
+                    <a href="roleplay.html">
+                        🎮 RolePlay
+                    </a>
+
+                    <a href="staff.html">
+                        🛡️ Staff
+                    </a>
+
+                    <a href="spolecznosc.html">
+                        👥 Społeczność
+                    </a>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- AKTUALNOŚCI -->
+
+            <a href="index.html#aktualnosci">
+                Aktualności
+            </a>
+
+
+
+            <!-- GALERIA -->
+
+            <a href="index.html#galeria">
+                Galeria
+            </a>
+
+
+
+            <!-- REGULAMIN -->
+
+            <a href="index.html#regulaminy">
+                Regulamin
+            </a>
+
+
+
+            <!-- DISCORD -->
+
+            <a href="index.html#discord">
+                Discord
+            </a>
+
+
+        </nav>
+
+    </header>
+
+
+
+    <!-- =====================================
+         SPOŁECZNOŚĆ
+    ====================================== -->
+
+    <main class="community-page">
+
+        <div class="community-content">
+
+
+            <!-- NADPIS -->
+
+            <p class="section-small">
+                LUBIN RP
+            </p>
+
+
+            <h1 class="community-title">
+
+                Nasza <span>Społeczność</span>
+
+            </h1>
+
+
+            <p class="community-description">
+
+                Lubin RP to nie tylko RolePlay.
+                To przede wszystkim społeczność graczy,
+                którzy wspólnie tworzą wyjątkową atmosferę,
+                ciekawe sytuacje oraz niezapomniane historie.
+
+            </p>
+
+
+
+            <!-- =====================================
+                 KARTY SPOŁECZNOŚCI
+            ====================================== -->
+
+            <div class="community-info">
+
+
+                <!-- GRACZE -->
+
+                <div class="community-card">
+
+                    <div class="community-icon">
+                        👥
+                    </div>
+
+
+                    <h2>
+                        Gracze
+                    </h2>
+
+
+                    <p>
+
+                        Poznaj nowych graczy,
+                        nawiązuj znajomości
+                        i wspólnie twórzcie ciekawe
+                        historie podczas rozgrywki.
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- WSPÓLNA ROZGRYWKA -->
+
+                <div class="community-card">
+
+                    <div class="community-icon">
+                        🎮
+                    </div>
+
+
+                    <h2>
+                        Wspólna rozgrywka
+                    </h2>
+
+
+                    <p>
+
+                        Graj razem z innymi członkami
+                        społeczności i twórz coraz lepszy
+                        RolePlay w Emergency Hamburg.
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- WYDARZENIA -->
+
+                <div class="community-card">
+
+                    <div class="community-icon">
+                        🏆
+                    </div>
+
+
+                    <h2>
+                        Wydarzenia
+                    </h2>
+
+
+                    <p>
+
+                        Bierz udział w wydarzeniach,
+                        specjalnych akcjach oraz innych
+                        aktywnościach organizowanych
+                        przez serwer.
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- ROZMOWA -->
+
+                <div class="community-card">
+
+                    <div class="community-icon">
+                        💬
+                    </div>
+
+
+                    <h2>
+                        Rozmowa
+                    </h2>
+
+
+                    <p>
+
+                        Rozmawiaj z innymi graczami,
+                        dziel się pomysłami i bądź częścią
+                        naszej codziennej społeczności.
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- INFORMACJE -->
+
+                <div class="community-card">
+
+                    <div class="community-icon">
+                        📢
+                    </div>
+
+
+                    <h2>
+                        Informacje
+                    </h2>
+
+
+                    <p>
+
+                        Bądź na bieżąco z najnowszymi
+                        informacjami, zmianami oraz wydarzeniami
+                        dotyczącymi Lubin RP.
+
+                    </p>
+
+                </div>
+
+
+
+                <!-- WSPÓŁPRACA -->
+
+                <div class="community-card">
+
+                    <div class="community-icon">
+                        🤝
+                    </div>
+
+
+                    <h2>
+                        Współpraca
+                    </h2>
+
+
+                    <p>
+
+                        Razem rozwijamy społeczność
+                        i staramy się, aby Lubin RP
+                        było coraz lepszym miejscem
+                        dla graczy.
+
+                    </p>
+
+                </div>
+
+
+            </div>
+
+
+
+            <!-- =====================================
+                 DISCORD
+            ====================================== -->
+
+            <div class="community-discord">
+
+
+                <h2>
+                    💬 Dołącz do naszej społeczności
+                </h2>
+
+
+                <p>
+
+                    Chcesz poznać innych graczy,
+                    dowiedzieć się o wydarzeniach
+                    oraz być na bieżąco z Lubin RP?
+
+                </p>
+
+
+                <a
+                    class="community-button"
+                    href="https://discord.gg/lubinrp"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                >
+
+                    💬 DOŁĄCZ NA DISCORD
+
+                </a>
+
+
+            </div>
+
+
+
+            <!-- =====================================
+                 POWRÓT
+            ====================================== -->
+
+            <a
+                href="index.html#start"
+                class="community-back"
+            >
+
+                ← Wróć na stronę główną
+
+            </a>
+
+
+        </div>
+
+    </main>
+
+
+
+    <!-- =====================================
+         FOOTER
+    ====================================== -->
+
+    <footer>
+
+        <div class="logo">
+
+            <span>LUBIN</span> <b>RP</b>
+
+        </div>
+
+
+        <p>
+
+            © 2026 Lubin RP. Wszelkie prawa zastrzeżone.
+
+        </p>
+
+    </footer>
+
+
+</body>
+
+</html>
